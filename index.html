@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="fr">
 <head>
+<meta name="p:domain_verify" content="0fcc2527a5180f0eabb22decffbe0dc5"/>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="icon" href="img/e_l81.webp">
@@ -13,7 +14,11 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://legacis81.com/img/le-sceau-des-heritages.png">
 <meta name="twitter:image:alt" content="Le Sceau des Héritages, bannière de la Maison LEGACIS81">
-<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<style>body{margin:0}img{max-width:100%}[hidden]{display:none!important}.legacy-film{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center;margin:0 0 36px;padding:clamp(14px,3vw,30px);border:1px solid var(--or)}
+.legacy-film-player{display:block;width:100%;aspect-ratio:16/9;height:auto;border:0;background:var(--noir)}
+.legacy-film h3{margin:8px 0 12px}.legacy-film-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+@media(max-width:720px){.legacy-film{grid-template-columns:minmax(0,1fr)}}
+</style>
 </head>
 <body>
 <title>Maison LEGACIS81</title>
@@ -393,6 +398,19 @@ footer .legal{border-top:1px solid #2b2620;margin-top:36px;padding-top:18px;disp
       <p class="eyebrow fr">Sélection</p><p class="eyebrow en">Selection</p>
       <h2 class="fr" style="margin:10px 0 28px">Pièces de la maison</h2>
       <h2 class="en" style="margin:10px 0 28px">Pieces from the House</h2>
+      <div class="legacy-film" aria-labelledby="legacy-film-title">
+        <iframe class="legacy-film-player" width="560" height="315" loading="lazy" src="https://www.youtube-nocookie.com/embed/2VQfhQbpTjU" title="Carry Your Legacy V03 — LEGACIS81" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+        <div>
+          <p class="eyebrow fr">Le film de la Maison</p><p class="eyebrow en">The House film</p>
+          <h3 id="legacy-film-title">Carry Your Legacy V03</h3>
+          <p class="fr">Un film sur les racines qui nous façonnent et l’héritage que nous choisissons de transmettre.</p>
+          <p class="en">A film about the roots that shape us and the legacy we choose to pass on.</p>
+          <div class="legacy-film-links">
+            <a class="btn gold" href="#collections"><span class="fr">Découvrir les pièces</span><span class="en">Explore the pieces</span></a>
+            <a class="btn ghost" href="https://youtu.be/2VQfhQbpTjU" target="_blank" rel="noopener noreferrer"><span class="fr">Voir le film sur YouTube</span><span class="en">Watch the film on YouTube</span></a>
+          </div>
+        </div>
+      </div>
       <div class="grid" id="home-picks"></div>
     </div>
   </section>
